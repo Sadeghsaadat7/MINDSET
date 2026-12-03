@@ -5,7 +5,7 @@
 **Report date:** 2026-12-03  
 **Related document:** MINDSET-AIOP-001, Version 1.0  
 **Related document status:** FINAL — APPROVED BY HUMAN AUTHORITY  
-**Report status:** PUBLISHED — AWAITING HUMAN REVIEW AND ACCEPTANCE  
+**Report status:** ACCEPTED — HUMAN PROJECT OWNER (2026-12-03)  
 **Repository:** `Sadeghsaadat7/MINDSET`  
 **Branch:** `main`
 
@@ -186,13 +186,13 @@ The README currently provides a concise repository-level description. It does no
 | Claude onboarding/configuration | Not performed | Explicitly outside this work's scope |
 | External integrations/account configuration | Not performed | Explicitly outside this work's scope |
 | Project-specific operational prompts | Not performed | Separate future work, if authorized |
-| Human acceptance of this report | Pending | Published to GitHub; awaiting Human Project Owner review and acceptance |
+| Human acceptance of this report | Accepted | Human Project Owner formally confirmed final acceptance on 2026-12-03 |
 
 ## 10. Limitations and Open Points
 
 1. The historical source treatment is summarized at the consolidation level; this report does not assert a forensic line-by-line comparison against every historical source and conversation.
 2. The published Word file's presence and commit are verified, and its correspondence to the approved master has been confirmed by the Human Project Owner. An independent visual-layout audit is not claimed.
-3. The report has been published to GitHub, but Human Project Owner acceptance remains pending. Publication does not itself constitute acceptance.
+3. The Human Project Owner formally accepted this report on 2026-12-03. This acceptance is distinct from publication and is recorded below.
 4. No Claude onboarding, platform configuration, deployment, or project-specific execution is represented as completed.
 5. The repository currently uses root-level placement for the two deliverables. No folder reorganization is proposed by this report.
 
@@ -202,8 +202,18 @@ MINDSET-AIOP-001 v1.0 has been consolidated as the cross-project foundational AI
 
 The publication evidence, document identity, repository paths, and known verification boundaries are recorded above. The foundational policy's approval does not itself authorize Claude onboarding, external integrations, deployment, or project-specific operational work.
 
-**Current report state:** PUBLISHED — AWAITING HUMAN REVIEW AND ACCEPTANCE.  
-**Next authorized action:** The Human Project Owner reviews the published report and either formally accepts it or identifies required corrections. Human acceptance remains pending.
+**Current report state:** ACCEPTED — HUMAN PROJECT OWNER (2026-12-03).  
+**Acceptance record:** The Human Project Owner formally confirmed final acceptance of this report on 2026-12-03. The report is accepted; no further review action remains open for this document.
+
+---
+
+## 12. Human Acceptance Record
+
+- **Acceptance status:** ACCEPTED BY HUMAN PROJECT OWNER.
+- **Acceptance date:** 2026-12-03.
+- **Acceptance evidence:** Explicit final acceptance communicated by the Human Project Owner in the project conversation on 2026-12-03.
+- **Accepted artifact:** This report, Version 1.0, at the repository root on `main`.
+- **Publication baseline:** Commit `3a720b43adbca6150c9e258d2819fdef952f828a`; acceptance is a subsequent human decision and does not retroactively change that publication commit.
 
 ---
 
